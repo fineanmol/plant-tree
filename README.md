@@ -1,4 +1,4 @@
-🌳 Updated on Tue, 01 Dec 2026 17:20:19 GMT
+🌱 Updated on Wed, 02 Dec 2026 03:37:01 GMT
 
-> "First, solve the problem. Then, write the code."
+> "The best error message is the one that never shows up."
 
