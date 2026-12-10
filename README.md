@@ -1,4 +1,4 @@
-🌿 Updated on Thu, 10 Dec 2026 01:36:54 GMT
+🪴 Updated on Thu, 10 Dec 2026 05:58:41 GMT
 
-> "Perfection is achieved not when there is nothing more to add, but when there is nothing left to take away."
+> "The best error message is the one that never shows up."
 
