@@ -1,4 +1,4 @@
-🍀 Updated on Sat, 12 Dec 2026 15:33:29 GMT
+🍀 Updated on Sat, 12 Dec 2026 22:44:25 GMT
 
-> "It works on my machine."
+> "Before software can be reusable, it first has to be usable."
 
