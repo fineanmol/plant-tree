@@ -1,4 +1,4 @@
-🌿 Updated on Tue, 15 Dec 2026 14:57:06 GMT
+🎄 Updated on Tue, 15 Dec 2026 20:16:56 GMT
 
-> "Truth can only be found in one place: the code."
+> "Sometimes it pays to stay in bed on Monday, rather than spending the rest of the week debugging Monday's code."
 
