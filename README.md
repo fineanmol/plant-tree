@@ -1,4 +1,4 @@
-🌲 Updated on Wed, 16 Dec 2026 17:36:52 GMT
+🌲 Updated on Wed, 16 Dec 2026 20:21:47 GMT
 
-> "Code is like humor. When you have to explain it, it's bad."
+> "The best error message is the one that never shows up."
 
