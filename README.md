@@ -1,4 +1,4 @@
-🎋 Updated on Wed, 23 Dec 2026 14:22:57 GMT
+🌾 Updated on Wed, 23 Dec 2026 18:01:03 GMT
 
-> "The best error message is the one that never shows up."
+> "Before software can be reusable, it first has to be usable."
 
