@@ -1,4 +1,4 @@
-🎋 Updated on Wed, 23 Dec 2026 20:55:55 GMT
+🪴 Updated on Thu, 24 Dec 2026 00:11:33 GMT
 
-> "The best error message is the one that never shows up."
+> "Sometimes it pays to stay in bed on Monday, rather than spending the rest of the week debugging Monday's code."
 
