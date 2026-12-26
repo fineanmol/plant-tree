@@ -1,4 +1,4 @@
-🎄 Updated on Sat, 26 Dec 2026 07:13:33 GMT
+🌿 Updated on Sat, 26 Dec 2026 13:45:05 GMT
 
-> "Perfection is achieved not when there is nothing more to add, but when there is nothing left to take away."
+> "Sometimes it pays to stay in bed on Monday, rather than spending the rest of the week debugging Monday's code."
 
